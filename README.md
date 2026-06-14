@@ -3,8 +3,10 @@
 A single-page, self-contained **Magic: The Gathering Commander** deck browser themed
 around **Black Bolt, Inhuman King** from *Marvel Super Heroes Commander* (set code `MSC`).
 
-The page renders a curated ~99-card **Azorius (W/U) spellslinger-control** deck as an
-EDHRec/Moxfield-style visual grid. **Every card image is pulled live from the
+The page renders a curated ~99-card **Azorius (W/U) spellslinger-combo** deck as an
+EDHRec/Moxfield-style visual grid. The plan: draw and dig to survive, grow Black Bolt
+with noncreature spells, then **Isochron Scepter + Dramatic Reversal** for infinite mana
+and a deterministic kill. **Every card image is pulled live from the
 [Scryfall API](https://scryfall.com/docs/api) in the browser.**
 
 > ⚠️ Scryfall is blocked inside Claude's build/sandbox containers, but **not** on
@@ -20,9 +22,12 @@ EDHRec/Moxfield-style visual grid. **Every card image is pulled live from the
 ## How it works
 
 1. Loads the deck definition from `cards.json`.
-2. For each card, fetches `https://api.scryfall.com/cards/named?exact=<name>&set=msc`
-   (falling back to the no-set query on 404), **throttled ~90 ms apart** with an
-   `Accept: application/json` header.
+2. For each card, fetches `https://api.scryfall.com/cards/named?exact=<name>`
+   (one request per card), **throttled ~90 ms apart** with an
+   `Accept: application/json` header. Only the **commander** is queried with
+   `&set=msc` (it is the lone MSC printing), which avoids the double-request
+   storm that previously triggered Scryfall rate-limiting (HTTP 429 →
+   spurious "art pending").
 3. **Color-identity safety net:** every card's `color_identity` must be a subset of
    `{W, U}`. Violators (e.g. *Finest Hour*, which is Bant/green) are **dropped from the
    render and logged to the console** — they are never silently included.

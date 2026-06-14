@@ -2,7 +2,7 @@
   "meta": {
     "title": "Black Bolt, Inhuman King",
     "set": "msc",
-    "archetype": "Azorius Spellslinger Control",
+    "archetype": "Azorius Spellslinger Combo",
     "commander": {
       "name": "Black Bolt, Inhuman King",
       "preferSet": "msc"
@@ -11,108 +11,120 @@
   "sections": [
     {
       "number": "01",
-      "id": "royal-family",
-      "title": "The Royal Family",
-      "blurb": "The silent king assembles his kin behind the walls of Attilan.",
+      "id": "voice-of-the-king",
+      "title": "Voice of the King",
+      "blurb": "Every noncreature spell swells the silent king. Cheap spells become a growing, evasive threat — and a stream of tokens.",
       "cards": [
-        "Lockjaw, Slobbering Teleporter",
-        "Brago, King Eternal",
-        "Emry, Lurker of the Loch",
-        "Sai, Master Thopterist",
-        "Vega, the Watcher"
+        "Monastery Mentor",
+        "Murmuring Mystic",
+        "Talrand, Sky Summoner",
+        "Archmage Emeritus",
+        "Whirlwind of Thought",
+        "Metallurgic Summonings"
       ]
     },
     {
       "number": "02",
+      "id": "cantrips",
+      "title": "Cantrip Cascade",
+      "blurb": "One- and two-mana spells that dig to the next piece, fuel Black Bolt's +2/+2, and keep the chain alive.",
+      "cards": [
+        "Ponder",
+        "Brainstorm",
+        "Preordain",
+        "Opt",
+        "Consider",
+        "Serum Visions",
+        "Sleight of Hand",
+        "Anticipate",
+        "Frantic Search",
+        "Fact or Fiction",
+        "Mystical Tutor",
+        "Merchant Scroll"
+      ]
+    },
+    {
+      "number": "03",
+      "id": "card-advantage",
+      "title": "Endless Whisper",
+      "blurb": "The engines that refill the hand and keep spells flowing turn after turn.",
+      "cards": [
+        "Rhystic Study",
+        "Mystic Remora",
+        "Sphinx's Revelation",
+        "The Mirari Conjecture",
+        "Windfall",
+        "Mystic Confluence",
+        "Pull from Tomorrow"
+      ]
+    },
+    {
+      "number": "04",
       "id": "the-silence",
       "title": "The Silence",
-      "blurb": "He rules without speaking — counter and tax every word spoken against him.",
+      "blurb": "He rules without speaking — counter, tax, and exile every answer the table tries to speak against him.",
       "cards": [
         "Counterspell",
         "Swan Song",
         "Mana Drain",
         "Dovin's Veto",
-        "Render Silent",
         "An Offer You Can't Refuse",
         "Fierce Guardianship",
-        "Monologue Tax",
-        "Smothering Tithe",
-        "Rhystic Study",
+        "Archmage's Charm",
+        "Muddle the Mixture",
+        "Render Silent",
+        "Supreme Will",
+        "Swords to Plowshares",
+        "Path to Exile",
         "Cyclonic Rift",
         "Supreme Verdict",
-        "Farewell"
+        "Farewell",
+        "Teferi's Protection"
       ]
     },
     {
-      "number": "03",
-      "id": "negative-zone",
-      "title": "The Negative Zone Barrier",
-      "blurb": "Maximus walls the Royal Family away — a fortress no attacker wishes to cross.",
-      "cards": [
-        "Negative Zone Portal",
-        "Propaganda",
-        "Ghostly Prison",
-        "Sphere of Safety",
-        "Teferi's Protection",
-        "Settle the Wreckage",
-        "Archmage's Charm"
-      ]
-    },
-    {
-      "number": "04",
+      "number": "05",
       "id": "lethal-voice",
       "title": "Lethal Voice",
-      "blurb": "Provoke the king at your peril — his whisper is a weapon, made unblockable.",
+      "blurb": "Shield the king and open a lane — once he's grown from a turn of spells, one whisper ends a player.",
       "cards": [
-        "Spellskite",
-        "Bident of Thassa",
-        "Curiosity",
-        "Rogue's Passage",
+        "Lightning Greaves",
+        "Swiftfoot Boots",
         "Whispersilk Cloak",
         "Aqueous Form"
       ]
     },
     {
-      "number": "05",
-      "id": "the-scream",
-      "title": "The Scream",
-      "blurb": "FF #59 — full power unleashed. The silence finally breaks the world.",
-      "cards": [
-        "Finest Hour",
-        "Sublime Epiphany",
-        "Approach of the Second Sun",
-        "Rite of Replication",
-        "Blatant Thievery"
-      ]
-    },
-    {
       "number": "06",
-      "id": "spell-engine",
-      "title": "The Spell Engine",
-      "blurb": "Card flow to fuel the chain — draw, dig, and recur the silence.",
+      "id": "the-combo",
+      "title": "Break the Silence",
+      "blurb": "Isochron Scepter imprints Dramatic Reversal — infinite untaps, infinite spells, infinite mana. Then the silence finally breaks the world.",
       "cards": [
-        "Ponder",
-        "Brainstorm",
-        "Mystic Remora",
-        "Fact or Fiction",
-        "The Mirari Conjecture",
-        "Whirlwind of Thought",
-        "Mystic Sanctuary"
+        "Isochron Scepter",
+        "Dramatic Reversal",
+        "Aetherflux Reservoir",
+        "Walking Ballista",
+        "Approach of the Second Sun",
+        "Whir of Invention",
+        "Fabricate"
       ]
     },
     {
       "number": "07",
       "id": "ramp",
-      "title": "Ramp & Mana Rocks",
-      "blurb": "Silent artifacts that still trigger the king's noncreature engine.",
+      "title": "Silent Engines",
+      "blurb": "Mana rocks that ramp the early game — and untap under Dramatic Reversal to fuel the infinite loop.",
       "cards": [
         "Sol Ring",
+        "Mana Vault",
         "Arcane Signet",
         "Azorius Signet",
         "Talisman of Progress",
+        "Coldsteel Heart",
+        "Prismatic Lens",
         "Mind Stone",
-        "Thought Vessel",
-        "Fellwar Stone"
+        "Fellwar Stone",
+        "Thought Vessel"
       ]
     },
     {
@@ -130,7 +142,12 @@
         "Reliquary Tower",
         "Hengegate Pathway",
         "Glacial Fortress",
-        "Port Town"
+        "Port Town",
+        "Seachrome Coast",
+        "Adarkar Wastes",
+        "Prairie Stream",
+        "Mystic Sanctuary",
+        "Rogue's Passage"
       ]
     }
   ]

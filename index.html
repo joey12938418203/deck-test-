@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Black Bolt, Inhuman King — EDH Deck Browser</title>
-<meta name="description" content="An Azorius (W/U) Commander deck built around Black Bolt, Inhuman King — a silence held until it breaks the world." />
+<meta name="description" content="An Azorius (W/U) spellslinger-combo Commander deck built around Black Bolt, Inhuman King — a silence held until it breaks the world." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -414,13 +414,13 @@
     Black Bolt
   </span>
   <a class="nav__link" href="#commander">Commander</a>
-  <a class="nav__link" href="#royal-family">01 Royal Family</a>
-  <a class="nav__link" href="#the-silence">02 The Silence</a>
-  <a class="nav__link" href="#negative-zone">03 Negative Zone</a>
-  <a class="nav__link" href="#lethal-voice">04 Lethal Voice</a>
-  <a class="nav__link" href="#the-scream">05 The Scream</a>
-  <a class="nav__link" href="#spell-engine">06 Spell Engine</a>
-  <a class="nav__link" href="#ramp">07 Ramp</a>
+  <a class="nav__link" href="#voice-of-the-king">01 Voice of the King</a>
+  <a class="nav__link" href="#cantrips">02 Cantrips</a>
+  <a class="nav__link" href="#card-advantage">03 Card Advantage</a>
+  <a class="nav__link" href="#the-silence">04 The Silence</a>
+  <a class="nav__link" href="#lethal-voice">05 Lethal Voice</a>
+  <a class="nav__link" href="#the-combo">06 The Combo</a>
+  <a class="nav__link" href="#ramp">07 Silent Engines</a>
   <a class="nav__link" href="#lands">08 Lands</a>
   <a class="nav__link" href="#basics">Basics</a>
 </nav>
@@ -440,7 +440,7 @@
       <span class="pip pip--w" title="White">W</span>
       <span class="pip pip--u" title="Blue">U</span>
     </div>
-    <div><span class="tag">Azorius Spellslinger Control</span></div>
+    <div><span class="tag">Azorius Spellslinger Combo</span></div>
   </div>
 </header>
 
@@ -466,11 +466,15 @@
     <div class="commander-wrap" id="commander-wrap">
       <!-- commander card injected here -->
       <div class="commander-text">
-        <span class="kicker">Commander · {2}{W}{U}</span>
+        <span class="kicker">Commander · {2}{W}{U} · 3/3 Flying</span>
         <h2>Black Bolt, Inhuman King</h2>
-        <p>Stay silent — counter, tax, and pillowfort while the Royal Family assembles.
-           Then break silence and swing with a pumped, evasive king. Every card here is
-           color-identity-legal in Azorius; any stowaway from another color is filtered
+        <p>Every noncreature spell gives him <strong>+2/+2</strong>, so a turn of cheap
+           spells turns the silent king into a lethal, evasive threat — and
+           <em>Lethal Voice</em> punishes anyone who targets him. The plan: dig and draw
+           to stay alive, then <strong>Isochron Scepter + Dramatic Reversal</strong> for
+           infinite untaps — infinite spells, infinite mana, and a deterministic kill
+           (a gigantic flying king, Aetherflux Reservoir, or Walking Ballista). Every card
+           is color-identity-legal in Azorius; any stowaway from another color is filtered
            out and logged to the console.</p>
       </div>
     </div>
@@ -669,7 +673,10 @@
     for (const shell of shells) {
       for (const name of shell.sec.cards) {
         let data = null, err = null;
-        try { data = await fetchCard(name, deck.meta.set); }
+        // Only the commander is actually printed in MSC; querying ?set=msc for
+        // every card fired a second request per card and got us rate-limited
+        // (429 → "art pending"). General cards resolve in a single name lookup.
+        try { data = await fetchCard(name); }
         catch (e) { err = e; }
         await sleep(THROTTLE_MS);
 
