@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Black Bolt, Inhuman King",
+    "set": "msc",
+    "archetype": "Azorius Spellslinger Control",
+    "commander": {
+      "name": "Black Bolt, Inhuman King",
+      "preferSet": "msc"
+    }
+  },
+  "sections": [
+    {
+      "number": "01",
+      "id": "royal-family",
+      "title": "The Royal Family",
+      "blurb": "The silent king assembles his kin behind the walls of Attilan.",
+      "cards": [
+        "Lockjaw, Slobbering Teleporter",
+        "Brago, King Eternal",
+        "Emry, Lurker of the Loch",
+        "Sai, Master Thopterist",
+        "Vega, the Watcher"
+      ]
+    },
+    {
+      "number": "02",
+      "id": "the-silence",
+      "title": "The Silence",
+      "blurb": "He rules without speaking — counter and tax every word spoken against him.",
+      "cards": [
+        "Counterspell",
+        "Swan Song",
+        "Mana Drain",
+        "Dovin's Veto",
+        "Render Silent",
+        "An Offer You Can't Refuse",
+        "Fierce Guardianship",
+        "Monologue Tax",
+        "Smothering Tithe",
+        "Rhystic Study",
+        "Cyclonic Rift",
+        "Supreme Verdict",
+        "Farewell"
+      ]
+    },
+    {
+      "number": "03",
+      "id": "negative-zone",
+      "title": "The Negative Zone Barrier",
+      "blurb": "Maximus walls the Royal Family away — a fortress no attacker wishes to cross.",
+      "cards": [
+        "Negative Zone Portal",
+        "Propaganda",
+        "Ghostly Prison",
+        "Sphere of Safety",
+        "Teferi's Protection",
+        "Settle the Wreckage",
+        "Archmage's Charm"
+      ]
+    },
+    {
+      "number": "04",
+      "id": "lethal-voice",
+      "title": "Lethal Voice",
+      "blurb": "Provoke the king at your peril — his whisper is a weapon, made unblockable.",
+      "cards": [
+        "Spellskite",
+        "Bident of Thassa",
+        "Curiosity",
+        "Rogue's Passage",
+        "Whispersilk Cloak",
+        "Aqueous Form"
+      ]
+    },
+    {
+      "number": "05",
+      "id": "the-scream",
+      "title": "The Scream",
+      "blurb": "FF #59 — full power unleashed. The silence finally breaks the world.",
+      "cards": [
+        "Finest Hour",
+        "Sublime Epiphany",
+        "Approach of the Second Sun",
+        "Rite of Replication",
+        "Blatant Thievery"
+      ]
+    },
+    {
+      "number": "06",
+      "id": "spell-engine",
+      "title": "The Spell Engine",
+      "blurb": "Card flow to fuel the chain — draw, dig, and recur the silence.",
+      "cards": [
+        "Ponder",
+        "Brainstorm",
+        "Mystic Remora",
+        "Fact or Fiction",
+        "The Mirari Conjecture",
+        "Whirlwind of Thought",
+        "Mystic Sanctuary"
+      ]
+    },
+    {
+      "number": "07",
+      "id": "ramp",
+      "title": "Ramp & Mana Rocks",
+      "blurb": "Silent artifacts that still trigger the king's noncreature engine.",
+      "cards": [
+        "Sol Ring",
+        "Arcane Signet",
+        "Azorius Signet",
+        "Talisman of Progress",
+        "Mind Stone",
+        "Thought Vessel",
+        "Fellwar Stone"
+      ]
+    },
+    {
+      "number": "08",
+      "id": "lands",
+      "title": "The Lands of Attilan",
+      "blurb": "The white-and-blue mana base of the hidden city.",
+      "cards": [
+        "Command Tower",
+        "Hallowed Fountain",
+        "Flooded Strand",
+        "Celestial Colonnade",
+        "Mystic Gate",
+        "Otawara, Soaring City",
+        "Reliquary Tower",
+        "Hengegate Pathway",
+        "Glacial Fortress",
+        "Port Town"
+      ]
+    }
+  ]
+}
